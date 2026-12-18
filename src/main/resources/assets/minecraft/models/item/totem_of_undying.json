@@ -1,0 +1,62 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "minecraft:item/totem_of_undying"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "luxury:item/totem/phantom"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 2
+   },
+   "model": "luxury:item/totem/ember"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 3
+   },
+   "model": "luxury:item/totem/frost"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "luxury:item/totem/toxic"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "luxury:item/totem/solar"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "luxury:item/totem/royal"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7
+   },
+   "model": "luxury:item/totem/shadow"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8
+   },
+   "model": "luxury:item/totem/sakura"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 9
+   },
+   "model": "luxury:item/totem/oracle"
+  }
+ ]
+}

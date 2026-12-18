@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "com.proximageracao.luxury.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftClientMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "ClientPlayerEntityMixin",
+    "LivingEntityMixin",
+    "HeldItemRendererMixin",
+    "ItemRendererMixin",
+    "ClientWorldPropertiesMixin",
+    "InGameHudMixin",
+    "TotemParticleMixin",
+    "PostEffectProcessorAccessor",
+    "ParticleManagerMixin",
+    "EntityRenderDispatcherMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

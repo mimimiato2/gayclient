@@ -1,0 +1,62 @@
+{
+ "parent": "minecraft:item/handheld",
+ "textures": {
+  "layer0": "minecraft:item/iron_sword"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 1
+   },
+   "model": "luxury:item/sword/bayonet"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 2
+   },
+   "model": "luxury:item/sword/butterfly"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 3
+   },
+   "model": "luxury:item/sword/karambit"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 4
+   },
+   "model": "luxury:item/sword/katana"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 5
+   },
+   "model": "luxury:item/sword/stiletto"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 6
+   },
+   "model": "luxury:item/sword/huntsman"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7
+   },
+   "model": "luxury:item/sword/bowie"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 8
+   },
+   "model": "luxury:item/sword/dagger"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 9
+   },
+   "model": "luxury:item/sword/crescent"
+  }
+ ]
+}

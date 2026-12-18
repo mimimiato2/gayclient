@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "luxury",
+  "version": "${version}",
+  "name": "TRPD7 Client",
+  "description": "TRPD7 Client: client de box PvP com modulos HUD, backgrounds, totems custom e 3D swords.",
+  "environment": "client",
+  "mixins": ["luxury.mixins.json"],
+  "entrypoints": { "client": ["com.proximageracao.luxury.LuxuryClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "fabric-api": "*" }
+}
